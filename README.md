@@ -859,6 +859,17 @@ Poe 是问答社区 Quora 旗下的一款 AI 问答应用，支持 ChatGPT、Cla
 <br/>
 
 
+### 7.2、Claude-node
+
+
+Claude Code 的 Python 封装库，可通过 stream-json 控制 Claude Code CLI，实现持久化 AI 助手会话。
+
+
+地址：https://github.com/claw-army/claude-node
+
+<br/>
+
+
 
 ### 7.2、Bard
 
